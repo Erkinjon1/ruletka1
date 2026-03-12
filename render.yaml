@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: randomchat-uz
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: JAVA_OPTS
+        value: "-Xmx512m"
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false

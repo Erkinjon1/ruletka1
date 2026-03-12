@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RandomChat - Bekor Video Chat | Darhol Ulanish</title>
+    <meta name="description"
+        content="Bekor video chat ilovasi. Butun dunyo bo'ylab tasodifiy odamlar bilan darhol ulaning. Ro'yxatdan o'tish talab qilmaydi. Xavfsiz peer-to-peer video qo'ng'iroqlar.">
+    <meta name="keywords"
+        content="video chat, tasodifiy chat, anonim chat, bekor video qo'ng'iroq, WebRTC chat, P2P video, tezkor video chat, notanishlar bilan chat omegle">
+
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://randomchat-hfta.onrender.com">
+
+    <meta property="og:title" content="RandomChat - Bekor Video Chat">
+    <meta property="og:description"
+        content="Butun dunyo bo'ylab tasodifiy odamlar bilan xavfsiz video chat orqali darhol ulaning. Ro'yxatdan o'tish shart emas.">
+    <meta property="og:image" content="https://randomchat-hfta.onrender.com/assets/preview.jpg">
+    <meta property="og:url" content="https://randomchat-hfta.onrender.com">
+    <meta property="og:type" content="website">
+
+    <meta name="author" content="Hari Thatikonda">
+    <link rel="shortcut icon" href="assets/spider.png?v=2" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+
+    <link rel="stylesheet" href="index.css?v=2">
+</head>
+
+<body>
+    <header>
+        <h1>Bekor Video Chat</h1>
+        <p>Butun dunyo bo'ylab tasodifiy odamlar bilan darhol ulaning. Ro'yxatdan o'tish, login shart emas. Faqat xavfsiz, peer-to-peer video qo'ng'iroqlar.</p>
+        <div class="active-users">
+            <i class="fa-solid fa-users"></i>
+            <span id="user-count">...</span> kishi onlayn
+        </div>
+        <button class="cta-button" onclick="openGuidelinesModal()">Hozir Ulanishni Boshlang</button>
+    </header>
+
+    <main>
+        <!-- <section class="hero">
+            <img src="assets/preview.jpg" alt="A preview of the RandomChat video chat interface showing two users connected.">
+        </section> -->
+
+        <div class="content-wrapper">
+            <section class="features">
+                <div class="feature">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h3>Tezkor Ulanishlar</h3>
+                    <p>Bosish orqali soniyalar ichida tasodifiy shaxs bilan ulaning. Kutish shart emas, qiyinchilik yo'q.</p>
+                </div>
+                <div class="feature">
+                    <i class="fa-solid fa-user-secret"></i>
+                    <h3>To'liq Anonim</h3>
+                    <p>Login yoki shaxsiy ma'lumot talab qilmaydi. Sizning identifikatsiyangiz har doim shaxsiy qoladi.</p>
+                </div>
+                <div class="feature">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Xavfsiz & Shaxsiy</h3>
+                    <p>Suhbatlar peer-to-peer va shifrlangan. Biz hech qachon sizning ma'lumotingizni ko'rmaymiz yoki saqlamaymiz.</p>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2>Qanday Ishlaydi</h2>
+                <ol>
+                    <li><a class="highlight-link" onclick="openGuidelinesModal()">"Hozir Ulanishni Boshlang"</a> tugmasini bosing.</li>
+                    <li>Jamoat qoidalarini o'qing va rozilik bering.</li>
+                    <li>Kamera va mikrofonga ruxsat bering.</li>
+                    <li>Suhbatni boshlang! Yangi odam bilan uchrashish uchun "Keyingi" tugmasini bosing.</li>
+                </ol>
+            </section>
+
+            <section class="bottom-cta">
+                <h2>Ulanishga Tayyormisiz?</h2>
+                <button class="cta-button" onclick="openGuidelinesModal()">Hozir Ulanishni Boshlang</button>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="producthunt-badge">
+                    <a href="https://www.producthunt.com/products/randomchat?embed=true&utm_source=badge-featured&utm_medium=badge&utm_source=badge-randomchat"
+                        target="_blank">
+                        <img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1008327&theme=neutral&t=1760345381317"
+                            alt="RandomChat - Meet strangers instantly, chat anonymously, connect globally | Product Hunt" />
+                    </a>
+                </div>
+    
+                <div class="social-links">
+                    <a href="https://github.com/thughari/RandomChat" target="_blank" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:thughari3@gmail.com" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+    
+            <div class="footer-bottom">
+                <p>© 2025 <strong>RandomChat</strong>. Ko'ngil ochish uchun yaratilgan. |
+                    <a href="privacy.html">Maxfiylik Siyosati</a>
+                </p>
+                <p class="credit">
+                    <i class="fa-solid fa-heart"></i> bilan yaratilgan
+                    <a href="https://thughari.github.io" target="_blank" rel="noopener noreferrer">
+                        Hari Thatikonda
+                    </a> va
+                    <a href="https://pawanbudati.github.io/portfolio" target="_blank" rel="noopener noreferrer">
+                        Pavan Budati
+                    </a> tomonidan
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Guidelines Modal HTML -->
+    <div id="guidelines-modal" class="modal-overlay" onclick="closeGuidelinesModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <h2>Jamoat Qoidalari</h2>
+            <div class="modal-body">
+                <p><strong>Xush kelibsiz!</strong> Jamoamizni har bir kishi uchun xavfsiz va qiziqarli saqlash uchun, iltimos, ushbu oddiy qoidalarga rozilik bering:</p>
+                <ul>
+                    <li><strong>Hurmat qiling:</strong> Tazyiqov, nafrat so'zlari, irqchilik, jinsiy kamsitish yoki boshqa har qanday tajovuzkor xulq qat'iy man etiladi.</li>
+                    <li><strong>Noqonuniy Kontent Yo'q:</strong> Yalang'ochlik, jinsiy aniq materiallar yoki umumiy tomoshabinlar uchun xavfsiz bo'lmagan boshqa narsalarni translyatsiya qilmang.</li>
+                    <li><strong>Noqonuniy Faoliyat Yo'q:</strong> Noqonuniy harakatlarni targ'ib qilmang, amalga oshirmang yoki ko'rsatmang.</li>
+                    <li><strong>Maxfiyatni Himoya Qiling:</strong> To'liq ismingiz, manzilingiz yoki moliyaviy tafsilotlar kabi shaxsiy ma'lumotlarni baham ko'rmang.</li>
+                    <li><strong>Tahdidlar yoki Zo'ravonlik Yo'q:</strong> Har qanday turdagi tahdidlar bag'rikenglik ko'rsatilmaydi.</li>
+                </ul>
+                <p>Ushbu qoidalarni buzish blokga olib kelishi mumkin. Siz nazoratdasiz: suhbatni istalgan vaqtda to'xtatishingiz mumkin.</p>
+            </div>
+            <div class="modal-buttons">
+                <button class="cta-button" onclick="window.location.href='app.html'">Tushunib Oldim va Roziman</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "RandomChat",
+        "url": "https://randomchat-hfta.onrender.com",
+        "description": "Free anonymous video chat application that randomly connects users for peer-to-peer video conversations",
+        "applicationCategory": "CommunicationApplication",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "operatingSystem": "Any",
+        "author": { "@type": "Person", "name": "Hari Thatikonda", "url": "https://github.com/thughari" }
+    }
+    </script>
+    <script>
+        const modal = document.getElementById('guidelines-modal');
+
+        function openGuidelinesModal() {
+            modal.style.display = 'flex';
+        }
+
+        function closeGuidelinesModal(event) {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        function updateUserCount() {
+            fetch('/api/active-users')
+                .then(response => response.json())
+                .then(data => {
+                    const userCount = document.getElementById('user-count');
+                    userCount.textContent = data.count;
+
+                    userCount.classList.add('pulse');
+                    setTimeout(() => userCount.classList.remove('pulse'), 1000);
+                })
+                .catch(error => console.error('Error fetching user count:', error));
+        }
+
+        // Initial user count update
+        updateUserCount();
+
+        // Update count every 60 seconds
+        // setInterval(updateUserCount, 60000);
+    </script>
+</body>
+
+</html>
